@@ -1,0 +1,26 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <ListBox x:Name="listbox1" HorizontalAlignment="Left" Height="99" Margin="63,49,0,0"
+                 VerticalAlignment="Top" Width="664">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <TextBlock>
+                        <TextBlock.Text>
+                            <MultiBinding StringFormat=" {0} - {1} - {2} - {3}">
+                                <Binding Path="Name" />
+                                <Binding Path="Surname" />
+                                <Binding Path="Address" />
+                                <Binding Path="Email" />
+                            </MultiBinding>
+                        </TextBlock.Text>
+                    </TextBlock>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="63,178,0,0"
+                VerticalAlignment="Top" Width="75" Click="ButtonClick" />
+    </Grid>
+</Window>
